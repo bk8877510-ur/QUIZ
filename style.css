@@ -1,0 +1,145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.quiz-box,
+.result-box{
+    width:90%;
+    max-width:600px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.result-box{
+    display:none;
+    text-align:center;
+}
+
+.quiz-box h1,
+.result-box h2{
+    text-align:center;
+    color:#333;
+    margin-bottom:20px;
+}
+
+.progress{
+    width:100%;
+    height:10px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+#progress-bar{
+    height:100%;
+    width:0%;
+    background:#28a745;
+    transition:0.4s;
+}
+
+#question-number{
+    color:#555;
+    font-size:16px;
+    margin-bottom:10px;
+}
+
+#question{
+    margin-bottom:20px;
+    color:#222;
+}
+
+.option{
+    width:100%;
+    background:#ceda6b;
+    border:2px solid transparent;
+    border-radius:10px;
+    padding:15px;
+    margin:10px 0;
+    cursor:pointer;
+    transition:.3s;
+    font-size:17px;
+}
+
+.option:hover{
+    background:#dbeafe;
+    border-color:#4facfe;
+}
+
+.option.selected{
+    background:#4facfe;
+    color:white;
+    border-color:#0077ff;
+}
+
+.buttons{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:20px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#007bff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#score{
+    font-size:24px;
+    margin:20px 0;
+    color:#28a745;
+}
+
+@media(max-width:600px){
+
+.quiz-box,
+.result-box{
+    padding:20px;
+}
+
+#question{
+    font-size:20px;
+}
+
+.option{
+    font-size:15px;
+}
+
+button{
+    width:100%;
+}
+
+.buttons{
+    justify-content:center;
+}
+
+}
